@@ -1,0 +1,34 @@
+/* Write your CSS here */
+.cart-summary-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+.head-total-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+.checkout-button {
+  background-color: #0b69ff;
+  font-weight: bold;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  height: 30px;
+  width: 200px;
+}
+.total-amount {
+  font-weight: bold;
+  font-size: 20px;
+}
+.button-quantity-container {
+  display: flex;
+  flex-direction: column;
+  align-items: right;
+}
+.order-total-heading {
+  color: #616e7c;
+  font-size: 17px;
+}
